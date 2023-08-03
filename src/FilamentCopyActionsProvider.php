@@ -5,10 +5,10 @@ namespace Webbingbrasil\FilamentCopyActions;
 use Filament\Facades\Filament;
 use Illuminate\Support\HtmlString;
 use Webbingbrasil\FilamentCopyActions\Forms\Actions\CopyAction;
-use Filament\PluginServiceProvider;
+use Illuminate\Support\ServiceProvider;
 use Spatie\LaravelPackageTools\Package;
 
-class FilamentCopyActionsProvider extends PluginServiceProvider
+class FilamentCopyActionsProvider extends ServiceProvider
 {
     public function configurePackage(Package $package): void
     {

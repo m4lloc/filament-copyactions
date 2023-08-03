@@ -2,7 +2,7 @@
     'content',
     'iconColor',
     'success',
-    'icon' => 'heroicon-o-clipboard-copy'
+    'icon' => 'heroicon-o-clipboard-document'
 ])
 @php
     $darkMode = config('filament.darkMode');

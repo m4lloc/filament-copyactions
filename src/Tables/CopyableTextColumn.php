@@ -7,7 +7,7 @@ use Filament\Tables\Columns\TextColumn;
 
 class CopyableTextColumn extends TextColumn
 {
-    protected string | Closure | null $icon = 'heroicon-o-clipboard-copy';
+    protected string | Closure | null $icon = 'heroicon-o-clipboard-document';
 
     protected string | Closure | null $copyIconColor = null;
 
